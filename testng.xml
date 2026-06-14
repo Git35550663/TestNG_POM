@@ -1,0 +1,16 @@
+
+<suite name="Suite" parallel="tests" thread-count="2">
+
+    <listeners>
+        <listener class-name="listeners.MyListener"/>
+    </listeners>
+
+    <test name="Login Test">
+
+        <classes>
+            <class name="LoginTest.LoginTest"/>
+        </classes>
+
+    </test>
+
+</suite>
